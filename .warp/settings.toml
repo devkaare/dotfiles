@@ -106,4 +106,4 @@ toast_duration_secs = 8
 [session]
 
 [session.new_session_shell_override]
-executable = "/opt/homebrew/Cellar/fish/4.9.3/bin/fish"
+executable = "/opt/homebrew/bin/fish"
