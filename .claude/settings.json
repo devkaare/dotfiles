@@ -18,7 +18,8 @@
     "ponytail@ponytail": true,
     "agent-skills@addy-agent-skills": true,
     "graphify@graphify": true,
-    "next-steps@hamzafer-next-steps": true
+    "next-steps@hamzafer-next-steps": true,
+    "caveman@caveman": true
   },
   "extraKnownMarketplaces": {
     "claude-code-warp": {
@@ -103,6 +104,12 @@
       "source": {
         "source": "directory",
         "path": "/Users/kareofferdal/.claude/local-marketplaces/hamzafer-next-steps"
+      }
+    },
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
       }
     }
   },
