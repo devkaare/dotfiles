@@ -1,0 +1,121 @@
+{
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
+  "enabledPlugins": {
+    "warp@claude-code-warp": true,
+    "cc-intelligent-ui@razorback16": true,
+    "plan-progress@zycck-mods": true,
+    "filetree@claude-code-filetree": true,
+    "claude-reflect@claude-reflect-marketplace": true,
+    "effortless@effortless": true,
+    "savvy-progress@modz": true,
+    "secret-box@claude-code-mods": true,
+    "cache-tax@karanb192-cache-tax": true,
+    "time-machine@better-claude": true,
+    "ponytail@ponytail": true,
+    "agent-skills@addy-agent-skills": true,
+    "graphify@graphify": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-code-warp": {
+      "source": {
+        "source": "github",
+        "repo": "warpdotdev/claude-code-warp"
+      }
+    },
+    "razorback16": {
+      "source": {
+        "source": "github",
+        "repo": "razorback16/cc-intelligent-ui"
+      }
+    },
+    "zycck-mods": {
+      "source": {
+        "source": "github",
+        "repo": "zycck/claude-mods"
+      }
+    },
+    "claude-code-filetree": {
+      "source": {
+        "source": "github",
+        "repo": "data-goblin/claude-code-filetree"
+      }
+    },
+    "claude-reflect-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "bayramannakov/claude-reflect"
+      }
+    },
+    "effortless": {
+      "source": {
+        "source": "github",
+        "repo": "HeyCubit/effortless"
+      }
+    },
+    "modz": {
+      "source": {
+        "source": "github",
+        "repo": "partalemre/MODZ"
+      }
+    },
+    "claude-code-mods": {
+      "source": {
+        "source": "github",
+        "repo": "ray-amjad/claude-code-mods"
+      }
+    },
+    "karanb192-cache-tax": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/kareofferdal/.claude/local-marketplaces/karanb192-cache-tax"
+      }
+    },
+    "better-claude": {
+      "source": {
+        "source": "github",
+        "repo": "midudev/better-claude"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "addy-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills"
+      }
+    },
+    "graphify": {
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify"
+      }
+    }
+  },
+  "pluginConfigs": {
+    "plan-progress@zycck-mods": {
+      "options": {
+        "twinkle": true
+      }
+    },
+    "filetree@claude-code-filetree": {
+      "options": {
+        "palette": "fg=#cdd6f4 accent=#89b4fa muted=#7f849c urgent=#f38ba8 selection=#45475a hover=#313244 jump=#cba6f7 added=#a6e3a1 untracked=#94e2d5 modified=#f9e2af renamed=#89b4fa add=#a6e3a1 del=#f38ba8",
+        "transparent": "on"
+      }
+    }
+  },
+  "theme": "auto",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    }
+  }
+}

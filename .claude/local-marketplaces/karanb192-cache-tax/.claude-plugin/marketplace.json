@@ -1,0 +1,8 @@
+{
+  "name": "karanb192-cache-tax",
+  "description": "Local wrapper for karanb192/cache-tax; avoids a name clash with ray-amjad/claude-code-mods.",
+  "owner": { "name": "Karan Bansal", "url": "https://github.com/karanb192" },
+  "plugins": [
+    { "name": "cache-tax", "source": { "source": "github", "repo": "karanb192/cache-tax" }, "description": "Keeps the prompt cache warm and asks before a cold send." }
+  ]
+}
