@@ -1,0 +1,8 @@
+{
+  "name": "hamzafer-next-steps",
+  "description": "Local wrapper for next-steps from hamzafer/claude-code-mods; avoids a name clash with ray-amjad/claude-code-mods.",
+  "owner": { "name": "Hamza Zafar", "url": "https://github.com/hamzafer" },
+  "plugins": [
+    { "name": "next-steps", "source": { "source": "git-subdir", "url": "https://github.com/hamzafer/claude-code-mods.git", "path": "mods/next-steps" }, "description": "Suggests 2 or 3 likely next prompts after each turn." }
+  ]
+}

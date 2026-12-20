@@ -17,7 +17,8 @@
     "time-machine@better-claude": true,
     "ponytail@ponytail": true,
     "agent-skills@addy-agent-skills": true,
-    "graphify@graphify": true
+    "graphify@graphify": true,
+    "next-steps@hamzafer-next-steps": true
   },
   "extraKnownMarketplaces": {
     "claude-code-warp": {
@@ -97,6 +98,17 @@
         "source": "github",
         "repo": "Graphify-Labs/graphify"
       }
+    },
+    "hamzafer-next-steps": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/kareofferdal/.claude/local-marketplaces/hamzafer-next-steps"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
     }
   },
   "pluginConfigs": {
@@ -112,10 +124,5 @@
       }
     }
   },
-  "theme": "auto",
-  "modelSettings": {
-    "claude-opus-5-5": {
-      "effortLevel": "medium"
-    }
-  }
+  "theme": "auto"
 }
