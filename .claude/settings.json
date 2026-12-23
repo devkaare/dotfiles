@@ -1,8 +1,14 @@
 {
+  "cleanupPeriodDays": 99999,
   "attribution": {
     "commit": "",
     "pr": "",
     "sessionUrl": false
+  },
+  "model": "opus",
+  "statusLine": {
+    "type": "command",
+    "command": "\"bash\" \"/Users/kareofferdal/.claude/hooks/caveman-statusline.sh\""
   },
   "enabledPlugins": {
     "warp@claude-code-warp": true,
@@ -19,7 +25,9 @@
     "agent-skills@addy-agent-skills": true,
     "graphify@graphify": true,
     "next-steps@hamzafer-next-steps": true,
-    "caveman@caveman": true
+    "caveman@caveman": true,
+    "impeccable@impeccable": true,
+    "last30days@last30days-skill": true
   },
   "extraKnownMarketplaces": {
     "claude-code-warp": {
@@ -111,6 +119,18 @@
         "source": "github",
         "repo": "JuliusBrussee/caveman"
       }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    "last30days-skill": {
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill"
+      }
     }
   },
   "modelSettings": {
@@ -131,10 +151,5 @@
       }
     }
   },
-  "theme": "auto",
-  "cleanupPeriodDays": 99999,
-  "statusLine": {
-    "type": "command",
-    "command": "\"bash\" \"/Users/kareofferdal/.claude/hooks/caveman-statusline.sh\""
-  }
+  "theme": "auto"
 }
