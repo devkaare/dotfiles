@@ -1,12 +1,12 @@
-# ---
+---
+"pane_group:resize_down": cmd-ctrl-shift-J
 "pane_group:navigate_up": cmd-ctrl-k
+"pane_group:add_right": cmd-ctrl-v
 "pane_group:resize_up": cmd-ctrl-shift-K
 "pane_group:resize_left": cmd-ctrl-shift-H
+"pane_group:navigate_left": cmd-ctrl-h
 "pane_group:add_down": cmd-ctrl-s
-"pane_group:resize_down": cmd-ctrl-shift-J
 "pane_group:navigate_right": cmd-ctrl-l
-"pane_group:add_right": cmd-ctrl-v
+"workspace:toggle_launch_config_palette": none
 "pane_group:resize_right": cmd-ctrl-shift-L
 "pane_group:navigate_down": cmd-ctrl-j
-"pane_group:navigate_left": cmd-ctrl-h
-# "workspace:toggle_launch_config_palette": none
